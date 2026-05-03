@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-class Student {
+class student {
     int id;
     String name;
     double marks;
